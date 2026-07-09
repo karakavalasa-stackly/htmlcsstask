@@ -150,9 +150,74 @@ h1{
     text-align:center;
     width:100%;
 }
-
-
 .city-content hr{
-    width:80px;
+    width:80px; 
     border:1px solid #d4a017;
+}
+
+.footer-section{
+    background:#111;
+    padding:80px 0;
+    color:white;
+}
+
+.footer-logo{
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.footer-title{
+    font-size:30px;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+.footer-text{
+    color:#999;
+    line-height:1.8;
+}
+
+.read-more{
+    color:#d4a017;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.read-more:hover{
+    color:white;
+}
+
+.footer-section p{
+    color:#bbb;
+    margin-bottom:15px;
+}
+
+.input-group .form-control{
+    background:transparent;
+    border:1px solid #555;
+    color:white;
+    height:50px;
+}
+
+.input-group .form-control::placeholder{
+    color:#aaa;
+}
+
+.btn-warning{
+    background:#d4a017;
+    border:none;
+    color:black;
+    font-weight:bold;
+    padding:0 30px;
+}
+
+.social{
+    color:white;
+    text-decoration:none;
+    margin-right:10px;
+}
+
+.social:hover{
+    color:#d4a017;
 }
