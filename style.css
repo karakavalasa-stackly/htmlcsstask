@@ -1,0 +1,158 @@
+.navbar{
+    background:#111;
+    padding:15px 30px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin:0 10px;
+    letter-spacing:2px;
+    font-weight:600;
+}
+
+.nav-link:hover{
+    color:#d4a017 !important;
+}
+
+.btn-outline-light{
+    border:1px solid gray;
+}
+
+.btn-outline-light:hover{
+    background:#d4a017;
+    color:black;
+}
+.banner{
+    background-image:url("bg-image.webp");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+}
+
+h1{
+    font-size:70px;
+    margin-bottom:50px;
+}
+.icon{
+    width:55px;
+    height:55px;
+    margin-bottom:15px;
+    filter: brightness(0) invert(1);
+}
+
+.row p{
+    color:white;
+    font-size:18px;
+    margin-top:15px;
+}
+
+
+.heading{
+    color:white;
+    font-size:18px;
+    margin-bottom:10px;
+    display:block;
+}
+
+.custom-box{
+    background:transparent;
+    color:white;
+    border:1px solid white;
+    height:50px;
+}
+
+.custom-box option{
+    color:black;
+}
+
+.btn-warning{
+    height:60px;
+    font-weight:bold;
+}
+
+.city-section{
+    padding:80px 0 50px;
+    background:#fff;
+}
+
+.city-heading{
+    font-size:52px;
+    font-weight:600;
+    color:#2d2d2d;
+    margin-bottom:20px;
+}
+
+
+.city-row{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:nowrap;
+    gap:20px;
+}
+
+.city-col{
+    flex:1;
+}
+
+.city-card{
+    height:420px;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+
+.card1{
+    background-image:url("chicago.jpeg");
+}
+
+.card2{
+    background-image:url("miami.jpeg");
+}
+
+.card3{
+    background-image:url("newyork.jpeg");
+}
+
+.card4{
+    background-image:url("sandiego.jpeg");
+}
+
+.card5{
+    background-image:url("san\ francisco.jpeg");
+}
+
+
+.city-card::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+}
+.city-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+    width:100%;
+}
+
+
+.city-content hr{
+    width:80px;
+    border:1px solid #d4a017;
+}
