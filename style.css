@@ -22,7 +22,6 @@
 .btn-outline-light{
     border:1px solid gray;
 }
-
 .btn-outline-light:hover{
     background:#d4a017;
     color:black;
@@ -40,7 +39,7 @@
     background:rgba(0,0,0,.45);
 }
 
-h1{
+.banner-heading{
     font-size:70px;
     margin-bottom:50px;
 }
@@ -51,7 +50,7 @@ h1{
     filter: brightness(0) invert(1);
 }
 
-.row p{
+.banner p{
     color:white;
     font-size:18px;
     margin-top:15px;
@@ -75,10 +74,16 @@ h1{
 .custom-box option{
     color:black;
 }
+.icon-box{
+    text-align:center;
+}
 
-.btn-warning{
-    height:60px;
-    font-weight:bold;
+.search-box{
+    margin-bottom:15px;
+}
+
+.search-btn-box{
+    margin-bottom:15px;
 }
 
 .city-section{
@@ -93,6 +98,11 @@ h1{
     margin-bottom:20px;
 }
 
+.city-para{
+    color:#555;
+    font-size:20px;
+    margin-bottom:40px;
+}
 
 .city-row{
     display:flex;
@@ -103,13 +113,15 @@ h1{
 
 .city-col{
     flex:1;
+    margin-bottom:20px;
 }
 
 .city-card{
-    height:420px;
+    height:360px;
     background-size:cover;
     background-position:center;
     position:relative;
+    overflow:hidden;
 }
 
 
@@ -130,9 +142,8 @@ h1{
 }
 
 .card5{
-    background-image:url("san\ francisco.jpeg");
+    background-image:url("san-francisco.jpeg");
 }
-
 
 .city-card::before{
     content:"";
@@ -154,7 +165,6 @@ h1{
     width:80px; 
     border:1px solid #d4a017;
 }
-
 .footer-section{
     background:#111;
     padding:80px 0;
@@ -199,7 +209,9 @@ h1{
     color:white;
     height:50px;
 }
-
+.footer-box{
+    margin-bottom:30px;
+}
 .input-group .form-control::placeholder{
     color:#aaa;
 }
@@ -209,8 +221,10 @@ h1{
     border:none;
     color:black;
     font-weight:bold;
+    height:60px;
     padding:0 30px;
 }
+
 
 .social{
     color:white;
@@ -220,4 +234,315 @@ h1{
 
 .social:hover{
     color:#d4a017;
+}
+/* responsive*/
+/* Mobile Small (0px - 575px)*/
+@media (max-width:575px){
+
+    .navbar{
+        padding:10px 15px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .nav-link{
+        margin:8px 0;
+    }
+
+    .btn-outline-light{
+        width:100%;
+        margin-top:15px;
+    }
+     /* Banner */
+
+     .banner{
+        height:auto;
+        padding:80px 0;
+    }
+
+    .banner-heading{
+        font-size:32px;
+        margin-bottom:30px;
+    }
+
+    .icon{
+        width:40px;
+        height:40px;
+    }
+
+    .icon-box{
+        flex:0 0 100%;
+        max-width:100%;
+        margin-bottom:20px;
+    }
+
+    .banner p{
+        font-size:14px;
+        margin-top:10px;
+    }
+
+    .heading{
+        font-size:16px;
+    }
+
+    .search-box,
+    .search-btn-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .btn-warning{
+        width:100%;
+        height:50px;
+    }
+    /*city */
+      .city-heading{
+        font-size:30px;
+    }
+
+    .city-para{
+        font-size:16px;
+    }
+
+    .city-row{
+        flex-wrap:wrap;
+    }
+
+    .city-col{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .city-card{
+        height:300px;
+    }
+    /*footer*/
+    .footer-section{
+        padding:50px 20px;
+        text-align:center;
+    }
+
+    .footer-logo{
+        font-size:26px;
+    }
+
+    .footer-title{
+        font-size:24px;
+    }
+
+    .footer-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .input-group{
+        flex-direction:column;
+    }
+
+    .input-group .form-control{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    .input-group-append{
+        width:100%;
+    }
+}
+/*large mobile*/
+@media (min-width:576px) and (max-width:767px){
+
+    .navbar{
+        padding:12px 20px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .nav-link{
+        margin:8px 0;
+    }
+
+    .btn-outline-light{
+        width:100%;
+        margin-top:15px;
+    }
+    /*banner*/
+       .banner{
+        height:auto;
+        padding:100px 0;
+    }
+
+    .banner-heading{
+        font-size:40px;
+    }
+    .banner p{
+       font-size:16px;
+       margin-top: 10px;
+    }
+
+    .icon-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .search-box,
+    .search-btn-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+    /*city*/
+    .city-heading{
+        font-size:36px;
+    }
+
+    .city-row{
+        flex-wrap:wrap;
+    }
+
+    .city-col{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .city-card{
+        height:320px;
+    }
+    /*footer*/
+    .footer-section{
+        padding:60px 20px;
+        text-align:center;
+    }
+
+    .footer-logo{
+        font-size:28px;
+    }
+
+    .footer-title{
+        font-size:26px;
+    }
+
+    .footer-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+
+    .input-group{
+        flex-direction:column;
+    }
+
+    .input-group .form-control{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    .input-group-append{
+        width:100%;
+    }
+
+    .btn-warning{
+        width:100%;
+        height:55px;
+    }
+}
+/*tablet*/
+@media (min-width:768px) and (max-width:991px){
+    /* Navbar */
+    .navbar{
+        padding:15px 20px;
+    }
+
+    .logo{
+        font-size:30px;
+    }
+    .navbar-nav{
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .nav-link{
+        margin:8px 0;
+    }
+
+    .btn-outline-light{
+        width:100%;
+        margin-top:15px;
+    }
+    /*banner*/
+    .banner{
+        height:auto;
+        padding:120px 0;
+    }
+
+    .banner-heading{
+        font-size:50px;
+    }
+    .banner p{
+    font-size:17px;
+    }
+
+    .icon-box{
+        flex:0 0 33.33%;
+        max-width:33.33%;
+    }
+
+    .search-box{
+        flex:0 0 50%;
+        max-width:50%;
+    }
+
+    .search-btn-box{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+    .btn-warning{
+       width:100%;
+       height:60px;
+   }
+    /*city*/
+     .city-heading{
+        font-size:42px;
+    }
+
+    .city-row{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:space-between;
+    }
+
+    .city-col{
+        flex:0 0 48%;
+        max-width:48%;
+    }
+
+    .city-card{
+        height:330px;
+    }
+    /*footer*/   
+      .footer-section{
+        padding:70px 30px;
+    }
+
+    .footer-box{
+        flex:0 0 50%;
+        max-width:50%;
+    }
+
+    .footer-box:last-child{
+        flex:0 0 100%;
+        max-width:100%;
+        margin-top:20px;
+    } 
 }
